@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial - Laundry Expert Buis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .steps-container {
+            display: grid;
+            gap: 30px;
+        }
+
+        .step {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .step:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .step-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-right: 20px;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+        }
+
+        .step-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1f2937;
+        }
+
+        .step-content {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .step-description {
+            font-size: 1.1rem;
+            color: #4b5563;
+            line-height: 1.8;
+        }
+
+        .step-description ul {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+
+        .step-description li {
+            margin: 8px 0;
+        }
+
+        .step-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .step-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #fef3c7, #fbbf24);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #f59e0b;
+        }
+
+        .feature-box {
+            background: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        .feature-box h4 {
+            color: #1e40af;
+            margin-bottom: 8px;
+        }
+
+        .cta-section {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            margin-top: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .step-content {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .step {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧺 Tutorial Aplikasi Laundry Expert Buis</h1>
+            <p>Panduan Lengkap Sistem Pakar Penentuan Prioritas Layanan Laundry</p>
+        </div>
+
+        <div class="steps-container">
+             Step 1: Registrasi 
+            <div class="step">
+                <div class="step-header">
+                    <div class="step-number">1</div>
+                    <div class="step-title">Daftar Akun Baru</div>
+                </div>
+                <div class="step-content">
+                    <div class="step-description">
+                        <p>Langkah pertama adalah membuat akun untuk mengakses sistem pakar laundry.</p>
+                        
+                        <div class="feature-box">
+                            <h4>📝 Data yang Diperlukan:</h4>
+                            <ul>
+                                <li>Nama lengkap</li>
+                                <li>Email aktif</li>
+                                <li>Password yang aman</li>
+                                <li>Nomor telepon (opsional)</li>
+                                <li>Alamat lengkap (opsional)</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight">
+                            <strong>💡 Tips:</strong> Gunakan email yang aktif karena akan digunakan untuk notifikasi pesanan dan konfirmasi layanan.
+                        </div>
+                    </div>
+                    <div class="step-image">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Login%20%26%20Register-rXV2zWEhQkjbV3jCQjagQNTU23twcd.jpg" alt="Halaman Registrasi">
+                    </div>
+                </div>
+            </div>
+
+             Step 2: Login 
+            <div class="step">
+                <div class="step-header">
+                    <div class="step-number">2</div>
+                    <div class="step-title">Masuk ke Aplikasi</div>
+                </div>
+                <div class="step-content">
+                    <div class="step-description">
+                        <p>Setelah berhasil mendaftar, masuk menggunakan kredensial yang telah dibuat.</p>
+                        
+                        <div class="feature-box">
+                            <h4>🔐 Cara Login:</h4>
+                            <ul>
+                                <li>Masukkan email/username</li>
+                                <li>Masukkan password</li>
+                                <li>Klik tombol "Login"</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight">
+                            <strong>👑 Login Admin:</strong> Untuk admin, gunakan username: <code>admin</code> dengan password khusus yang telah ditentukan.
+                        </div>
+                    </div>
+                    <div class="step-image">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Login%20%26%20Register-R0kBHLq0PcU3oaIPlwH8dNDqEtVAgf.jpg" alt="Halaman Login">
+                    </div>
+                </div>
+            </div>
+
+             Step 3: Dashboard 
+            <div class="step">
+                <div class="step-header">
+                    <div class="step-number">3</div>
+                    <div class="step-title">Jelajahi Dashboard</div>
+                </div>
+                <div class="step-content">
+                    <div class="step-description">
+                        <p>Setelah login, Anda akan masuk ke dashboard utama dengan berbagai fitur layanan.</p>
+                        
+                        <div class="feature-box">
+                            <h4>🏠 Fitur Dashboard:</h4>
+                            <ul>
+                                <li><strong>Pesan Laundry:</strong> Buat pesanan baru</li>
+                                <li><strong>Sistem Pakar:</strong> Konsultasi layanan</li>
+                                <li><strong>Pesanan Saya:</strong> Lihat status pesanan</li>
+                                <li><strong>Chat Admin:</strong> Hubungi customer service</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight">
+                            <strong>📊 Pesanan Terbaru:</strong> Dashboard menampilkan riwayat pesanan terbaru dengan status real-time (completed, processing, dll).
+                        </div>
+                    </div>
+                    <div class="step-image">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Dashboard%20User-2GdfjlLJL89H1066y5GYrTsBHiYmiN.jpg" alt="Dashboard User">
+                    </div>
+                </div>
+            </div>
+
+             Step 4: Konsultasi Sistem Pakar 
+            <div class="step">
+                <div class="step-header">
+                    <div class="step-number">4</div>
+                    <div class="step-title">Gunakan Sistem Pakar</div>
+                </div>
+                <div class="step-content">
+                    <div class="step-description">
+                        <p>Fitur unggulan yang menggunakan metode Forward Chaining untuk memberikan rekomendasi layanan terbaik.</p>
+                        
+                        <div class="feature-box">
+                            <h4>🧠 Cara Kerja Sistem Pakar:</h4>
+                            <ul>
+                                <li>Input berat cucian (kg)</li>
+                                <li>Pilih jenis layanan yang diinginkan</li>
+                                <li>Tentukan apakah butuh pakaian khusus</li>
+                                <li>Sistem akan menganalisis dan memberikan rekomendasi</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight">
+                            <strong>⚡ Forward Chaining:</strong> Sistem akan memproses data input dan memberikan estimasi waktu, prioritas, dan total harga yang optimal.
+                        </div>
+                    </div>
+                    <div class="step-image">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Konsultasi%20Pakar-8apO1oevqs8eHz7piOMudbVpey1Ryc.jpg" alt="Konsultasi Sistem Pakar">
+                    </div>
+                </div>
+            </div>
+
+             Step 5: Pemesanan 
+            <div class="step">
+                <div class="step-header">
+                    <div class="step-number">5</div>
+                    <div class="step-title">Buat Pesanan Laundry</div>
+                </div>
+                <div class="step-content">
+                    <div class="step-description">
+                        <p>Setelah mendapat rekomendasi dari sistem pakar, lanjutkan dengan membuat pesanan.</p>
+                        
+                        <div class="feature-box">
+                            <h4>📋 Jenis Layanan Tersedia:</h4>
+                            <ul>
+                                <li><strong>Cuci Reguler:</strong> Rp 5.000/kg (3 hari)</li>
+                                <li><strong>Cuci Express:</strong> Rp 15.000/kg (1 hari)</li>
+                                <li><strong>Setrika Uap Reguler:</strong> Rp 4.500/kg (3 hari)</li>
+                                <li><strong>Setrika Uap Express:</strong> Rp 10.000/kg (1 hari)</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight">
+                            <strong>🎯 Rekomendasi Sistem:</strong> Berdasarkan input Anda, sistem akan menampilkan prioritas (Tinggi/Sedang/Rendah) dan estimasi waktu yang akurat.
+                        </div>
+                    </div>
+                    <div class="step-image">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Pemesanan%20Layanan-WuyxCgOAUVRStU9iU62AjWbs8JH0ad.jpg" alt="Pemesanan Layanan">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
